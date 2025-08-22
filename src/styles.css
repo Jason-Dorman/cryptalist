@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --teal: #00E6D1; }
+html, body, #root { height: 100%; }
